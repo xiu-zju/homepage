@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>xiu</title>
+  <meta name="description" content="xiu 的个人主页">
+  <meta name="theme-color" content="#fdc975">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="xiu">
+  <meta property="og:description" content="一起听音乐、笔记、博客、读书笔记">
+  <meta property="og:url" content="https://showxiu.top/">
+  <meta property="og:image" content="https://showxiu.top/assets/avatar.jpg">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="apple-touch-icon" href="assets/icon.png">
+  <!-- 字体由 assets/fonts.js 按页面上写的字自动取，改文案不用管字体 -->
+  <link rel="preconnect" href="https://fonts.googleapis.cn" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.cn" crossorigin>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="home">
+  <header class="me" id="top">
+    <!-- 工牌后面的书桌：一摞书、猫、咖啡。手机上没有桌子，它们漂在波浪上 -->
+    <div class="desk" aria-hidden="true">
+      <svg class="pile" viewBox="0 0 170 196">
+        <g class="books"><rect y="168" width="170" height="28" rx="4" fill="#234c41"/><path d="M14 178v8M28 178v8" stroke="#fdc975" stroke-width="4"/>
+        <g class="top"><rect x="8" y="142" width="152" height="26" rx="4" fill="#6f9ee0"/><path d="M22 155h24" stroke="#f8f6ef" stroke-width="4" stroke-linecap="round"/></g></g>
+        <g transform="translate(16 -8)" fill="#232a55">
+          <g class="hop">
+            <path class="tail"/>
+            <path class="trunk" d="M35 150C24 122 34 96 46 76H84C96 96 106 122 95 150z"/>
+            <g class="head">
+              <path class="skull" d="M27 46 25 13Q25 5 32 9L53 23Q65 20 77 23L98 9Q105 5 105 13L103 46C110 69 90 82 65 82S20 69 27 46z"/>
+              <g class="eyes"><ellipse class="ball" cx="47" cy="51" rx="7.500" ry="8.500"/><ellipse class="ball" cx="83" cy="51" rx="7.500" ry="8.500"/><g class="pupils"><ellipse class="slit" cx="47" cy="51" rx="2.800" ry="5.600"/><ellipse class="slit" cx="83" cy="51" rx="2.800" ry="5.600"/></g></g>
+              <path class="lids" d="M39 50q8 7 16 0M75 50q8 7 16 0" opacity="0"/>
+            </g>
+            <path class="mark" d="M-6-29Q0-34 6-29L3.500-7Q0-4-3.500-7zM0-1a5 5 0 1 1 0 10a5 5 0 1 1 0-10z" transform="scale(0)"/>
+          </g>
+        </g>
+      </svg>
+      <svg class="mug" viewBox="0 0 97 78"><g class="cup"><g fill="none" stroke="#ffe2b0" stroke-width="6" stroke-linecap="round"><path class="steam" d="M24-12c-8-12 8-16 0-30"/><path class="steam" d="M50-12c-8-12 8-16 0-30"/></g><path d="M74 16h6a16 16 0 0 1 0 34h-6" fill="none" stroke="#f8f6ef" stroke-width="9"/><path d="M0 0H74V62a16 16 0 0 1-16 16H16A16 16 0 0 1 0 62z" fill="#f8f6ef"/></g></svg>
+    </div>
+    <!-- 一张从顶上垂下来的工牌 -->
+    <div class="badge"><i class="strap"></i><div class="card">
+    <div class="face"><img src="assets/face.jpg" width="440" height="440" alt="xiu 的头像"></div>
+    <div class="name">
+      <h1>
+        <svg viewBox="0 0 236 132" role="img" aria-label="xiu" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M14 54 74 118M74 54 14 118M114 54v64M154 54v34a30 30 0 0 0 60 0V54M214 54v64"/>
+          <circle cx="114" cy="16" r="15" fill="#fff" stroke="none"/>
+        </svg>
+        <span>的主页</span>
+      </h1>
+    </div>
+    </div><i class="clasp"></i></div>
+    <!-- 以下两块只在手机上出现 -->
+    <a class="down" href="#music"><span>向下滑动</span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v14M4.5 11.5 10 17l5.5-5.5"/></svg></a>
+    <nav class="strips" aria-label="四个小站">
+      <a class="music" href="#music"><b>一起听音乐</b><span>点首歌，一起听</span></a>
+      <a class="note" href="#note"><b>笔记</b><span>上课记的</span></a>
+      <a class="blog" href="#blog"><b>博客</b><span>漫展、比赛、折腾电脑</span></a>
+      <a class="book" href="#book"><b>读书笔记</b><span>摘抄和想法</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="panel music" id="music">
+      <div class="clip"><div class="inner">
+        <div class="scene" aria-hidden="true">
+          <svg class="buds" viewBox="0 0 600 520" preserveAspectRatio="xMidYMin meet">
+            <path class="wire" d="M300-600V150"/>
+            <g class="side left"><g class="sway">
+                <path class="wire" d="M300 168C300 250 272 262 300 330"/>
+                <g transform="translate(300 330) scale(-1 1)">
+                  <rect x="-11" y="-6" width="22" height="104" rx="11"/>
+                  <path d="M-11 84C-11 52 24 40 52 56s36 58 12 80-75 10-75-24z"/>
+                  <ellipse class="mesh" cx="55" cy="97" rx="13" ry="25" transform="rotate(-14 55 97)"/>
+                </g>
+            </g></g>
+            <g class="side right"><g class="sway">
+                <path class="wire" d="M300 168C300 250 328 262 300 330"/>
+                <g transform="translate(300 330)">
+                  <rect x="-11" y="-6" width="22" height="104" rx="11"/>
+                  <path d="M-11 84C-11 52 24 40 52 56s36 58 12 80-75 10-75-24z"/>
+                  <ellipse class="mesh" cx="55" cy="97" rx="13" ry="25" transform="rotate(-14 55 97)"/>
+                </g>
+            </g></g>
+            <rect class="split" x="289" y="132" width="22" height="50" rx="11"/>
+          </svg>
+        </div>
+        <div class="text">
+          <h2>一起听音乐</h2>
+          <p>点首歌，大家一起听。</p>
+          <a class="go" href="https://music.showxiu.top">music.showxiu.top</a>
+        </div>
+      </div></div>
+      <span class="label" aria-hidden="true">一起听音乐</span>
+      <div class="tip" aria-hidden="true"><b>一起听音乐</b><span>点首歌，一起听</span></div>
+    </section>
+
+    <section class="panel note" id="note">
+      <div class="clip"><div class="inner">
+        <div class="scene">
+          <div class="book-block">
+            <div class="paper" aria-hidden="true">
+              <p>欢迎来到<br>我的笔记本</p>
+              <p class="kao">σ`∀´)σ</p>
+            </div>
+            <nav class="tabs" aria-label="笔记分类">
+              <a href="https://note.showxiu.top/Programming%20language/">编程语言</a>
+              <a href="https://note.showxiu.top/Courses/">课内课程</a>
+              <a href="https://note.showxiu.top/Extracurricular/">课外积累</a>
+              <a href="https://note.showxiu.top/misc/Bonus/1/">杂项</a>
+            </nav>
+          </div>
+        </div>
+        <div class="text">
+          <h2>笔记</h2>
+          <p>上课随手记的。</p>
+          <a class="go" href="https://note.showxiu.top">note.showxiu.top</a>
+        </div>
+      </div></div>
+      <span class="label" aria-hidden="true">笔记</span>
+      <div class="tip" aria-hidden="true"><b>笔记</b><span>上课随手记的</span></div>
+    </section>
+
+    <section class="panel blog" id="blog">
+      <div class="clip"><div class="inner">
+        <div class="scene">
+          <svg class="windows" viewBox="0 0 600 520" preserveAspectRatio="xMidYMin meet">
+            <g class="win" transform="translate(38 46)"><rect width="76" height="108" rx="4"/><path class="bar" d="M38 0v108M0 40h76"/><path class="sill" d="M-6 113h88"/></g>
+            <g class="win" transform="translate(150 46)"><rect width="76" height="108" rx="4"/><path class="bar" d="M38 0v108M0 40h76"/><path class="sill" d="M-6 113h88"/></g>
+            <g class="win" transform="translate(262 46)"><rect width="76" height="108" rx="4"/><path class="bar" d="M38 0v108M0 40h76"/><path class="sill" d="M-6 113h88"/></g>
+            <a class="win lit" href="https://blog.showxiu.top/article/dayizhan2024" aria-label="2024 大艺展" transform="translate(374 46)"><rect width="76" height="108" rx="4"/><g class="in"><path d="M28 108 32 84h22l4 24z"/><path d="M42 86C40 66 30 58 18 56c2 14 10 22 24 30zM43 86c0-26 8-38 22-42 0 18-8 32-22 42zM42 84c-6-16-4-32 2-44 7 14 6 30-2 44z"/></g><path class="sill" d="M-6 113h88"/></a>
+            <g class="win" transform="translate(486 46)"><rect width="76" height="108" rx="4"/><path class="bar" d="M38 0v108M0 40h76"/><path class="sill" d="M-6 113h88"/></g>
+            <g class="win" transform="translate(38 192)"><rect width="76" height="108" rx="4"/><path class="bar" d="M38 0v108M0 40h76"/><path class="sill" d="M-6 113h88"/></g>
+            <g class="win" transform="translate(150 192)"><rect width="76" height="108" rx="4"/><path class="bar" d="M38 0v108M0 40h76"/><path class="sill" d="M-6 113h88"/></g>
+            <a class="win lit" href="https://blog.showxiu.top/article/beautiful-zsh" aria-label="zsh的美化" transform="translate(262 192)"><rect width="76" height="108" rx="4"/><g class="in"><path d="M12 108c0-24 12-34 28-34s28 10 28 34z"/><circle cx="41" cy="51" r="17"/><path d="M28 40C10 42 8 62 12 80c12-6 18-18 20-30z"/><rect class="lid" x="25" y="86" width="36" height="24" rx="3"/></g><path class="sill" d="M-6 113h88"/></a>
+            <g class="win" transform="translate(374 192)"><rect width="76" height="108" rx="4"/><path class="bar" d="M38 0v108M0 40h76"/><path class="sill" d="M-6 113h88"/></g>
+            <g class="win" transform="translate(486 192)"><rect width="76" height="108" rx="4"/><path class="bar" d="M38 0v108M0 40h76"/><path class="sill" d="M-6 113h88"/></g>
+            <g class="win" transform="translate(38 338)"><rect width="76" height="108" rx="4"/><path class="bar" d="M38 0v108M0 40h76"/><path class="sill" d="M-6 113h88"/></g>
+            <a class="win lit" href="https://blog.showxiu.top/article/cp30" aria-label="CP30" transform="translate(150 338)"><rect width="76" height="108" rx="4"/><g class="in"><path d="M20 108c-2-24 6-36 16-40l-2-20 9 7h9l9-7-1 20c8 8 10 24 8 40z"/><path d="M22 106C8 104 8 86 12 80" fill="none" stroke="#232a55" stroke-width="6" stroke-linecap="round"/></g><path class="sill" d="M-6 113h88"/></a>
+            <g class="win" transform="translate(262 338)"><rect width="76" height="108" rx="4"/><path class="bar" d="M38 0v108M0 40h76"/><path class="sill" d="M-6 113h88"/></g>
+            <g class="win" transform="translate(374 338)"><rect width="76" height="108" rx="4"/><path class="bar" d="M38 0v108M0 40h76"/><path class="sill" d="M-6 113h88"/></g>
+            <g class="win" transform="translate(486 338)"><rect width="76" height="108" rx="4"/><path class="bar" d="M38 0v108M0 40h76"/><path class="sill" d="M-6 113h88"/></g>
+          </svg>
+        </div>
+        <div class="text">
+          <h2>博客</h2>
+          <p class="latest"><span id="lead">最近写了</span>《<a id="post" href="https://blog.showxiu.top/article/dayizhan2024">2024 大艺展</a>》</p>
+          <a class="go" href="https://blog.showxiu.top">blog.showxiu.top</a>
+        </div>
+      </div></div>
+      <span class="label" aria-hidden="true">博客</span>
+      <div class="tip" aria-hidden="true"><b>博客</b><span>漫展、比赛、电脑</span></div>
+    </section>
+
+    <section class="panel book" id="book">
+      <div class="clip"><div class="inner">
+        <div class="scene">
+          <i class="ribbon" aria-hidden="true"></i>
+          <figure class="quote" id="quote">
+            <blockquote>我们读书，是为了知道自己并不孤单。</blockquote>
+            <figcaption>C. S. 刘易斯（《影子大地》）</figcaption>
+          </figure>
+        </div>
+        <div class="text">
+          <h2>读书笔记</h2>
+          <p id="reading">最近在读《饱食穷民》，斋藤茂男</p>
+          <a class="go" href="https://book.showxiu.top">book.showxiu.top</a>
+        </div>
+      </div></div>
+      <span class="label" aria-hidden="true">读书笔记</span>
+      <div class="tip" aria-hidden="true"><b>读书笔记</b><span>摘抄和想法</span></div>
+    </section>
+  </main>
+
+  <!-- 手机上的翻页圆点 -->
+  <nav class="dots" aria-label="翻页">
+    <a class="back" href="#top" aria-label="回到首页"><img src="assets/icon.png" alt=""></a>
+    <a class="dot" href="#music" aria-label="一起听音乐"></a>
+    <a class="dot" href="#note" aria-label="笔记"></a>
+    <a class="dot" href="#blog" aria-label="博客"></a>
+    <a class="dot" href="#book" aria-label="读书笔记"></a>
+  </nav>
+
+  <script src="assets/fonts.js" defer></script>
+  <script src="assets/cat.js" defer></script>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
